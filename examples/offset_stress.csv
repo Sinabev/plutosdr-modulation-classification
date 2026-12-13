@@ -1,0 +1,11 @@
+offset_hz,condition,windows,accuracy
+0,uncompensated,500,0.938
+0,known_offset_removed,500,0.938
+100,uncompensated,500,0.988
+100,known_offset_removed,500,0.938
+300,uncompensated,500,0.412
+300,known_offset_removed,500,0.938
+1000,uncompensated,500,0.304
+1000,known_offset_removed,500,0.938
+3000,uncompensated,500,0.198
+3000,known_offset_removed,500,0.938

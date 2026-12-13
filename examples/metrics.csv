@@ -1,0 +1,9 @@
+condition,samples,accuracy
+independent,1000,0.942
+gain_0.25,1000,0.942
+gain_4,1000,0.942
+unseen_noise_message,1000,0.929
+echo,1000,0.877
+rate_converted_burst_0dB,20,0.95
+rate_converted_burst_10dB,20,1.0
+rate_converted_burst_20dB,20,1.0
