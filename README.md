@@ -180,3 +180,8 @@ The second command stores a received I/Q file for subsequent analysis. Determine
 Research reference: T. J. O’Shea, T. Roy and T. C. Clancy, *Over-the-Air Deep Learning Based Radio Signal Classification*, IEEE Journal of Selected Topics in Signal Processing, 2018.
 
 References: [ADALM-PLUTO](https://wiki.analog.com/university/tools/pluto), [pyadi-iio documentation](https://analogdevicesinc.github.io/pyadi-iio/), and [Keras](https://keras.io/).
+
+
+
+Sina Zehtaban & Oguzhan Oguz
+
